@@ -42,7 +42,7 @@ export default function Navbar() {
           ))}
         </ul>
         <a
-          href="#contacto"
+          href="#reservar"
           className="hidden rounded-full bg-gold px-5 py-2 text-sm font-semibold text-ink transition hover:bg-white md:block"
         >
           Reservar

@@ -25,7 +25,7 @@ export default function Hero() {
           Barbería de autor en el corazón de Palermo. Tradición, precisión y buena onda en cada visita.
         </p>
         <a
-          href="#contacto"
+          href="#reservar"
           className="mt-10 inline-block rounded-full bg-gold px-8 py-4 font-semibold text-ink shadow-lg transition hover:scale-105 hover:bg-white"
         >
           Reservar turno
